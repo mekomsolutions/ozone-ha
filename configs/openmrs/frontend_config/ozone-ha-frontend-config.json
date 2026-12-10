@@ -29,9 +29,9 @@
   "@openmrs/esm-patient-registration-app": {
     "sections": [
       "demographics",
-      "ha-demographics",
       "contact",
       "ha-family",
+      "ha-demographics",
       "ha-emergency"
     ],
     "sectionDefinitions": [
@@ -43,7 +43,8 @@
           "gender",
           "dob",
           "id",
-          "passportnumber"
+          "passportnumber",
+          "telefono"
         ]
       },
       {
@@ -59,10 +60,9 @@
       },
       {
         "id": "contact",
-        "name": "Address and phone",
+        "name": "Address",
         "fields": [
-          "address",
-          "telefono"
+          "address"
         ]
       },
       {
@@ -79,8 +79,8 @@
         "name": "Emergency contact",
         "fields": [
           "emergenciaavisara",
-          "nota",
-          "telefonoavisar"
+          "telefonoavisar",
+          "nota"
         ]
       }
     ],
@@ -291,7 +291,7 @@
         "Passport number": "Passport number",
         "demographicsSection": "Personal details and identifiers",
         "ha-demographicsSection": "Additional information",
-        "contactSection": "Address and phone",
+        "contactSection": "Address",
         "ha-familySection": "Family information",
         "ha-emergencySection": "Emergency contact",
         "Country": "Country",
