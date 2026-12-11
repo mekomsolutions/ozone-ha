@@ -1,0 +1,719 @@
+{
+  "name": "General Consultation",
+  "description": "General outpatient consultation for Hospitalito Atitlán.",
+  "version": "1",
+  "published": true,
+  "retired": false,
+  "encounter": "Consultation",
+  "processor": "EncounterFormProcessor",
+  "pages": [
+    {
+      "label": "General Consultation",
+      "sections": [
+        {
+          "label": "Doctor's note",
+          "isExpanded": true,
+          "questions": [
+            {
+              "id": "historyOfPresentIllness",
+              "label": "History of illness",
+              "type": "obs",
+              "questionOptions": {
+                "rendering": "textarea",
+                "concept": "1390AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA"
+              }
+            },
+            {
+              "id": "labResults",
+              "label": "Laboratory results",
+              "type": "obs",
+              "questionOptions": {
+                "rendering": "textarea",
+                "concept": "2f1c4219-9b84-54b0-822b-3b0e7557d662"
+              }
+            }
+          ]
+        },
+        {
+          "label": "Physical examination",
+          "isExpanded": true,
+          "questions": [
+            {
+              "id": "examMode",
+              "label": "Exam format",
+              "type": "obs",
+              "questionOptions": {
+                "rendering": "radio",
+                "concept": "44401777-b1d6-5543-b6f1-813e3c892bc9",
+                "defaultValue": "2d74e46d-1920-5ebe-ac68-92fb0bf4f102",
+                "answers": [
+                  {
+                    "concept": "2d74e46d-1920-5ebe-ac68-92fb0bf4f102",
+                    "label": "Extended"
+                  },
+                  {
+                    "concept": "c75e493f-da02-5da0-aa2a-bab6ef3ae45d",
+                    "label": "Simple"
+                  }
+                ]
+              }
+            },
+            {
+              "id": "generalExamFinding",
+              "label": "General",
+              "type": "obs",
+              "questionOptions": {
+                "rendering": "radio",
+                "concept": "2c9773d0-e130-5528-945f-6c086b899e54",
+                "answers": [
+                  {
+                    "concept": "1115AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+                    "label": "Normal (NL)"
+                  },
+                  {
+                    "concept": "1116AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+                    "label": "Abnormal (ANL)"
+                  }
+                ]
+              }
+            },
+            {
+              "id": "generalExamComments",
+              "label": "Comments",
+              "type": "obs",
+              "questionOptions": {
+                "rendering": "textarea",
+                "concept": "310c4950-9214-5611-821e-1e3ab37f3547"
+              },
+              "hide": {
+                "hideWhenExpression": "examMode === 'c75e493f-da02-5da0-aa2a-bab6ef3ae45d'"
+              }
+            },
+            {
+              "id": "skinExamFinding",
+              "label": "Skin",
+              "type": "obs",
+              "questionOptions": {
+                "rendering": "radio",
+                "concept": "c0c5f1b8-9279-54d7-9d5a-aed3a2e4599e",
+                "answers": [
+                  {
+                    "concept": "1115AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+                    "label": "Normal",
+                    "hide": {
+                      "hideWhenExpression": "examMode === 'c75e493f-da02-5da0-aa2a-bab6ef3ae45d'"
+                    }
+                  },
+                  {
+                    "concept": "1116AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+                    "label": "Abnormal",
+                    "hide": {
+                      "hideWhenExpression": "examMode === 'c75e493f-da02-5da0-aa2a-bab6ef3ae45d'"
+                    }
+                  },
+                  {
+                    "concept": "1115AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+                    "label": "Normal (NL)",
+                    "hide": {
+                      "hideWhenExpression": "examMode !== 'c75e493f-da02-5da0-aa2a-bab6ef3ae45d'"
+                    }
+                  },
+                  {
+                    "concept": "1116AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+                    "label": "Abnormal (ANL)",
+                    "hide": {
+                      "hideWhenExpression": "examMode !== 'c75e493f-da02-5da0-aa2a-bab6ef3ae45d'"
+                    }
+                  }
+                ]
+              }
+            },
+            {
+              "id": "skinExamComments",
+              "label": "Comments",
+              "type": "obs",
+              "questionOptions": {
+                "rendering": "textarea",
+                "concept": "0579e7d6-c153-5811-bc27-2aaabf782a48"
+              },
+              "hide": {
+                "hideWhenExpression": "examMode === 'c75e493f-da02-5da0-aa2a-bab6ef3ae45d'"
+              }
+            },
+            {
+              "id": "headExamFinding",
+              "label": "Head",
+              "type": "obs",
+              "questionOptions": {
+                "rendering": "radio",
+                "concept": "e1fb45d0-0cc1-56c7-8d46-9935f0d8b191",
+                "answers": [
+                  {
+                    "concept": "1115AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+                    "label": "Normal"
+                  },
+                  {
+                    "concept": "1116AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+                    "label": "Abnormal"
+                  }
+                ]
+              }
+            },
+            {
+              "id": "headExamComments",
+              "label": "Comments",
+              "type": "obs",
+              "questionOptions": {
+                "rendering": "textarea",
+                "concept": "1c1dbd0a-eba1-53fe-8928-cad0085d3b14"
+              },
+              "hide": {
+                "hideWhenExpression": "examMode === 'c75e493f-da02-5da0-aa2a-bab6ef3ae45d'"
+              }
+            },
+            {
+              "id": "eyesExamFinding",
+              "label": "Eyes",
+              "type": "obs",
+              "questionOptions": {
+                "rendering": "radio",
+                "concept": "9e89403e-ab67-55de-8489-fdfd02343b8d",
+                "answers": [
+                  {
+                    "concept": "1115AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+                    "label": "Normal"
+                  },
+                  {
+                    "concept": "1116AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+                    "label": "Abnormal"
+                  }
+                ]
+              }
+            },
+            {
+              "id": "eyesExamComments",
+              "label": "Comments",
+              "type": "obs",
+              "questionOptions": {
+                "rendering": "textarea",
+                "concept": "988858df-1b26-505c-a673-73944ed0bfef"
+              },
+              "hide": {
+                "hideWhenExpression": "examMode === 'c75e493f-da02-5da0-aa2a-bab6ef3ae45d'"
+              }
+            },
+            {
+              "id": "earsExamFinding",
+              "label": "Ears",
+              "type": "obs",
+              "questionOptions": {
+                "rendering": "radio",
+                "concept": "e93fa482-5aa6-5008-9c02-5cb89978f08c",
+                "answers": [
+                  {
+                    "concept": "1115AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+                    "label": "Normal"
+                  },
+                  {
+                    "concept": "1116AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+                    "label": "Abnormal"
+                  }
+                ]
+              }
+            },
+            {
+              "id": "earsExamComments",
+              "label": "Comments",
+              "type": "obs",
+              "questionOptions": {
+                "rendering": "textarea",
+                "concept": "202f95ae-670d-5467-b8e1-413f8969e57a"
+              },
+              "hide": {
+                "hideWhenExpression": "examMode === 'c75e493f-da02-5da0-aa2a-bab6ef3ae45d'"
+              }
+            },
+            {
+              "id": "oropharynxExamFinding",
+              "label": "Oropharynx",
+              "type": "obs",
+              "questionOptions": {
+                "rendering": "radio",
+                "concept": "654040bb-13c1-53a4-bb64-5cb96845cf6f",
+                "answers": [
+                  {
+                    "concept": "1115AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+                    "label": "Normal"
+                  },
+                  {
+                    "concept": "1116AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+                    "label": "Abnormal"
+                  }
+                ]
+              }
+            },
+            {
+              "id": "oropharynxExamComments",
+              "label": "Comments",
+              "type": "obs",
+              "questionOptions": {
+                "rendering": "textarea",
+                "concept": "61bb55bc-e067-54df-ae0a-32867f1dd62b"
+              },
+              "hide": {
+                "hideWhenExpression": "examMode === 'c75e493f-da02-5da0-aa2a-bab6ef3ae45d'"
+              }
+            },
+            {
+              "id": "neckExamFinding",
+              "label": "Neck",
+              "type": "obs",
+              "questionOptions": {
+                "rendering": "radio",
+                "concept": "be1a8ad4-26a4-53ff-b1c9-561e2c60870a",
+                "answers": [
+                  {
+                    "concept": "1115AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+                    "label": "Normal"
+                  },
+                  {
+                    "concept": "1116AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+                    "label": "Abnormal"
+                  }
+                ]
+              }
+            },
+            {
+              "id": "neckExamComments",
+              "label": "Comments",
+              "type": "obs",
+              "questionOptions": {
+                "rendering": "textarea",
+                "concept": "456a38dd-e29b-5130-ae3d-3ea599ba578f"
+              },
+              "hide": {
+                "hideWhenExpression": "examMode === 'c75e493f-da02-5da0-aa2a-bab6ef3ae45d'"
+              }
+            },
+            {
+              "id": "anteriorChestExamFinding",
+              "label": "Anterior chest",
+              "type": "obs",
+              "questionOptions": {
+                "rendering": "radio",
+                "concept": "62204641-6cb7-5894-a845-a6533960baa2",
+                "answers": [
+                  {
+                    "concept": "1115AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+                    "label": "Normal"
+                  },
+                  {
+                    "concept": "1116AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+                    "label": "Abnormal"
+                  }
+                ]
+              }
+            },
+            {
+              "id": "anteriorChestExamComments",
+              "label": "Comments",
+              "type": "obs",
+              "questionOptions": {
+                "rendering": "textarea",
+                "concept": "5099ec3d-cf89-551b-bb34-9a1936704e5e"
+              },
+              "hide": {
+                "hideWhenExpression": "examMode === 'c75e493f-da02-5da0-aa2a-bab6ef3ae45d'"
+              }
+            },
+            {
+              "id": "posteriorChestExamFinding",
+              "label": "Posterior chest",
+              "type": "obs",
+              "questionOptions": {
+                "rendering": "radio",
+                "concept": "0d804799-9d42-5bbd-914d-0f0a26990425",
+                "answers": [
+                  {
+                    "concept": "1115AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+                    "label": "Normal"
+                  },
+                  {
+                    "concept": "1116AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+                    "label": "Abnormal"
+                  }
+                ]
+              }
+            },
+            {
+              "id": "posteriorChestExamComments",
+              "label": "Comments",
+              "type": "obs",
+              "questionOptions": {
+                "rendering": "textarea",
+                "concept": "8c487593-07c1-5040-9628-a9c5586fe18b"
+              },
+              "hide": {
+                "hideWhenExpression": "examMode === 'c75e493f-da02-5da0-aa2a-bab6ef3ae45d'"
+              }
+            },
+            {
+              "id": "heartExamFinding",
+              "label": "Heart",
+              "type": "obs",
+              "questionOptions": {
+                "rendering": "radio",
+                "concept": "d9c800fa-fc4a-528f-9018-bcaefcb5c333",
+                "answers": [
+                  {
+                    "concept": "1115AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+                    "label": "Normal"
+                  },
+                  {
+                    "concept": "1116AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+                    "label": "Abnormal"
+                  }
+                ]
+              }
+            },
+            {
+              "id": "heartExamComments",
+              "label": "Comments",
+              "type": "obs",
+              "questionOptions": {
+                "rendering": "textarea",
+                "concept": "07ed5363-22a4-56e1-945a-8070d6350f6d"
+              },
+              "hide": {
+                "hideWhenExpression": "examMode === 'c75e493f-da02-5da0-aa2a-bab6ef3ae45d'"
+              }
+            },
+            {
+              "id": "lungsExamFinding",
+              "label": "Lungs",
+              "type": "obs",
+              "questionOptions": {
+                "rendering": "radio",
+                "concept": "065175f9-ccff-5739-b46f-7d2b3271ff89",
+                "answers": [
+                  {
+                    "concept": "1115AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+                    "label": "Normal"
+                  },
+                  {
+                    "concept": "1116AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+                    "label": "Abnormal"
+                  }
+                ]
+              }
+            },
+            {
+              "id": "lungsExamComments",
+              "label": "Comments",
+              "type": "obs",
+              "questionOptions": {
+                "rendering": "textarea",
+                "concept": "1f4a9512-172a-5fcd-8194-e12ac288e6e0"
+              },
+              "hide": {
+                "hideWhenExpression": "examMode === 'c75e493f-da02-5da0-aa2a-bab6ef3ae45d'"
+              }
+            },
+            {
+              "id": "abdomenExamFinding",
+              "label": "Abdomen",
+              "type": "obs",
+              "questionOptions": {
+                "rendering": "radio",
+                "concept": "53fa48e4-7e70-51f9-b9a1-df8df9f4a84e",
+                "answers": [
+                  {
+                    "concept": "1115AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+                    "label": "Normal"
+                  },
+                  {
+                    "concept": "1116AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+                    "label": "Abnormal"
+                  }
+                ]
+              }
+            },
+            {
+              "id": "abdomenExamComments",
+              "label": "Comments",
+              "type": "obs",
+              "questionOptions": {
+                "rendering": "textarea",
+                "concept": "abe3be0c-b6d1-57f6-9dfb-dddc6ebc9daa"
+              },
+              "hide": {
+                "hideWhenExpression": "examMode === 'c75e493f-da02-5da0-aa2a-bab6ef3ae45d'"
+              }
+            },
+            {
+              "id": "armsExamFinding",
+              "label": "Arms",
+              "type": "obs",
+              "questionOptions": {
+                "rendering": "radio",
+                "concept": "4840b0c1-e014-5bdc-a1be-92e990ee1b3f",
+                "answers": [
+                  {
+                    "concept": "1115AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+                    "label": "Normal"
+                  },
+                  {
+                    "concept": "1116AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+                    "label": "Abnormal"
+                  }
+                ]
+              }
+            },
+            {
+              "id": "armsExamComments",
+              "label": "Comments",
+              "type": "obs",
+              "questionOptions": {
+                "rendering": "textarea",
+                "concept": "a56d6bd2-c97b-51a8-ba15-f14589927609"
+              },
+              "hide": {
+                "hideWhenExpression": "examMode === 'c75e493f-da02-5da0-aa2a-bab6ef3ae45d'"
+              }
+            },
+            {
+              "id": "legsExamFinding",
+              "label": "Legs",
+              "type": "obs",
+              "questionOptions": {
+                "rendering": "radio",
+                "concept": "7f4307e0-d8a6-59f3-b4d7-9ce52fd51194",
+                "answers": [
+                  {
+                    "concept": "1115AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+                    "label": "Normal"
+                  },
+                  {
+                    "concept": "1116AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+                    "label": "Abnormal"
+                  }
+                ]
+              }
+            },
+            {
+              "id": "legsExamComments",
+              "label": "Comments",
+              "type": "obs",
+              "questionOptions": {
+                "rendering": "textarea",
+                "concept": "52bd38ff-878e-5f7b-bcd4-da3140ef138c"
+              },
+              "hide": {
+                "hideWhenExpression": "examMode === 'c75e493f-da02-5da0-aa2a-bab6ef3ae45d'"
+              }
+            },
+            {
+              "id": "nervousSystemExamFinding",
+              "label": "Nervous system",
+              "type": "obs",
+              "questionOptions": {
+                "rendering": "radio",
+                "concept": "6395533c-3d91-5346-a060-edbf3da6d95f",
+                "answers": [
+                  {
+                    "concept": "1115AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+                    "label": "Normal"
+                  },
+                  {
+                    "concept": "1116AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+                    "label": "Abnormal"
+                  }
+                ]
+              }
+            },
+            {
+              "id": "nervousSystemExamComments",
+              "label": "Comments",
+              "type": "obs",
+              "questionOptions": {
+                "rendering": "textarea",
+                "concept": "292f860c-3de7-593c-8305-59d0c95efa36"
+              },
+              "hide": {
+                "hideWhenExpression": "examMode === 'c75e493f-da02-5da0-aa2a-bab6ef3ae45d'"
+              }
+            },
+            {
+              "id": "genitourinaryExamFinding",
+              "label": "Genitourinary",
+              "type": "obs",
+              "questionOptions": {
+                "rendering": "radio",
+                "concept": "2cab276e-4c9f-5e22-bbb8-2d408f64785c",
+                "answers": [
+                  {
+                    "concept": "1115AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+                    "label": "Normal"
+                  },
+                  {
+                    "concept": "1116AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+                    "label": "Abnormal"
+                  }
+                ]
+              }
+            },
+            {
+              "id": "genitourinaryExamComments",
+              "label": "Comments",
+              "type": "obs",
+              "questionOptions": {
+                "rendering": "textarea",
+                "concept": "2eab69fc-33d1-5b08-8758-b7ea2b85bafc"
+              },
+              "hide": {
+                "hideWhenExpression": "examMode === 'c75e493f-da02-5da0-aa2a-bab6ef3ae45d'"
+              }
+            },
+            {
+              "id": "rectumExamFinding",
+              "label": "Rectum",
+              "type": "obs",
+              "questionOptions": {
+                "rendering": "radio",
+                "concept": "93d6776a-b170-5257-bf9f-38c75bbcc55d",
+                "answers": [
+                  {
+                    "concept": "1115AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+                    "label": "Normal"
+                  },
+                  {
+                    "concept": "1116AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+                    "label": "Abnormal"
+                  }
+                ]
+              }
+            },
+            {
+              "id": "rectumExamComments",
+              "label": "Comments",
+              "type": "obs",
+              "questionOptions": {
+                "rendering": "textarea",
+                "concept": "a67128ec-cb06-5bb0-bf9d-98a401d1303e"
+              },
+              "hide": {
+                "hideWhenExpression": "examMode === 'c75e493f-da02-5da0-aa2a-bab6ef3ae45d'"
+              }
+            },
+            {
+              "id": "examComments",
+              "label": "Physical examination note: Comments",
+              "type": "obs",
+              "questionOptions": {
+                "rendering": "textarea",
+                "concept": "63b91cc1-cf19-5802-b8d4-26fb1f9b064c"
+              },
+              "hide": {
+                "hideWhenExpression": "examMode !== 'c75e493f-da02-5da0-aa2a-bab6ef3ae45d'"
+              }
+            }
+          ]
+        },
+        {
+          "label": "Diagnosis",
+          "isExpanded": true,
+          "questions": [
+            {
+              "id": "diagnosis",
+              "label": "Diagnosis (ICD-10)",
+              "type": "obs",
+              "questionOptions": {
+                "rendering": "checkbox-searchable",
+                "concept": "f65ca041-c7b1-5f96-a59e-4c033f9d5fd2"
+              }
+            }
+          ]
+        },
+        {
+          "label": "Treatment and plan",
+          "isExpanded": true,
+          "questions": [
+            {
+              "id": "treatment",
+              "label": "Treatment",
+              "type": "obs",
+              "questionOptions": {
+                "rendering": "textarea",
+                "concept": "f49ebd53-85f4-5cb2-bcb8-151347c97839"
+              }
+            },
+            {
+              "id": "managementPlan",
+              "label": "Plan",
+              "type": "obs",
+              "questionOptions": {
+                "rendering": "textarea",
+                "concept": "f9718087-7d6f-529a-9e62-856f4980ef39"
+              }
+            }
+          ]
+        },
+        {
+          "label": "Transfer to emergency",
+          "isExpanded": true,
+          "questions": [
+            {
+              "id": "emergencyTransfer",
+              "label": "Is transfer to the emergency department required?",
+              "type": "obs",
+              "questionOptions": {
+                "rendering": "radio",
+                "concept": "ccf85b04-8133-5684-aefd-136cfa52bad6",
+                "answers": [
+                  {
+                    "concept": "1065AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+                    "label": "Yes"
+                  },
+                  {
+                    "concept": "1066AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+                    "label": "No"
+                  }
+                ]
+              }
+            },
+            {
+              "id": "emergencyTransferReason",
+              "label": "Reason for transfer",
+              "type": "obs",
+              "questionOptions": {
+                "rendering": "textarea",
+                "concept": "f3f86b81-8b7f-5a46-9330-9a37d172fbf4"
+              },
+              "hide": {
+                "hideWhenExpression": "emergencyTransfer !== '1065AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA'"
+              }
+            }
+          ]
+        },
+        {
+          "label": "Physician details",
+          "isExpanded": true,
+          "questions": [
+            {
+              "id": "physicianName",
+              "label": "Physician name",
+              "type": "encounterProvider",
+              "readonly": true,
+              "questionOptions": {
+                "rendering": "encounter-provider",
+                "isSearchable": true
+              }
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "referencedForms": [],
+  "encounterType": "dd528487-82a5-4082-9c72-ed246bd49591"
+}
