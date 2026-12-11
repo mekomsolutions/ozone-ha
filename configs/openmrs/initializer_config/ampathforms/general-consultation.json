@@ -49,18 +49,18 @@
                 "answers": [
                   {
                     "concept": "2d74e46d-1920-5ebe-ac68-92fb0bf4f102",
-                    "label": "Physical examination (Option A – Extended)"
+                    "label": "Extended"
                   },
                   {
                     "concept": "c75e493f-da02-5da0-aa2a-bab6ef3ae45d",
-                    "label": "Physical examination (Option B – Simple)"
+                    "label": "Simple"
                   }
                 ]
               }
             },
             {
               "id": "generalExamFinding",
-              "label": "General: Normal / Abnormal",
+              "label": "General",
               "type": "obs",
               "questionOptions": {
                 "rendering": "radio",
@@ -79,7 +79,7 @@
             },
             {
               "id": "generalExamComments",
-              "label": "General: Comments",
+              "label": "Comments",
               "type": "obs",
               "questionOptions": {
                 "rendering": "textarea",
@@ -91,7 +91,7 @@
             },
             {
               "id": "skinExamFinding",
-              "label": "Skin: Normal / Abnormal",
+              "label": "Skin",
               "type": "obs",
               "questionOptions": {
                 "rendering": "radio",
@@ -130,7 +130,7 @@
             },
             {
               "id": "skinExamComments",
-              "label": "Skin: Comments",
+              "label": "Comments",
               "type": "obs",
               "questionOptions": {
                 "rendering": "textarea",
@@ -142,7 +142,7 @@
             },
             {
               "id": "headExamFinding",
-              "label": "Head: Normal / Abnormal",
+              "label": "Head",
               "type": "obs",
               "questionOptions": {
                 "rendering": "radio",
@@ -161,7 +161,7 @@
             },
             {
               "id": "headExamComments",
-              "label": "Head: Comments",
+              "label": "Comments",
               "type": "obs",
               "questionOptions": {
                 "rendering": "textarea",
@@ -173,7 +173,7 @@
             },
             {
               "id": "eyesExamFinding",
-              "label": "Eyes: Normal / Abnormal",
+              "label": "Eyes",
               "type": "obs",
               "questionOptions": {
                 "rendering": "radio",
@@ -192,7 +192,7 @@
             },
             {
               "id": "eyesExamComments",
-              "label": "Eyes: Comments",
+              "label": "Comments",
               "type": "obs",
               "questionOptions": {
                 "rendering": "textarea",
@@ -204,7 +204,7 @@
             },
             {
               "id": "earsExamFinding",
-              "label": "Ears: Normal / Abnormal",
+              "label": "Ears",
               "type": "obs",
               "questionOptions": {
                 "rendering": "radio",
@@ -223,7 +223,7 @@
             },
             {
               "id": "earsExamComments",
-              "label": "Ears: Comments",
+              "label": "Comments",
               "type": "obs",
               "questionOptions": {
                 "rendering": "textarea",
@@ -235,7 +235,7 @@
             },
             {
               "id": "oropharynxExamFinding",
-              "label": "Oropharynx: Normal / Abnormal",
+              "label": "Oropharynx",
               "type": "obs",
               "questionOptions": {
                 "rendering": "radio",
@@ -254,7 +254,7 @@
             },
             {
               "id": "oropharynxExamComments",
-              "label": "Oropharynx: Comments",
+              "label": "Comments",
               "type": "obs",
               "questionOptions": {
                 "rendering": "textarea",
@@ -266,7 +266,7 @@
             },
             {
               "id": "neckExamFinding",
-              "label": "Neck: Normal / Abnormal",
+              "label": "Neck",
               "type": "obs",
               "questionOptions": {
                 "rendering": "radio",
@@ -285,7 +285,7 @@
             },
             {
               "id": "neckExamComments",
-              "label": "Neck: Comments",
+              "label": "Comments",
               "type": "obs",
               "questionOptions": {
                 "rendering": "textarea",
@@ -297,7 +297,7 @@
             },
             {
               "id": "anteriorChestExamFinding",
-              "label": "Anterior chest: Normal / Abnormal",
+              "label": "Anterior chest",
               "type": "obs",
               "questionOptions": {
                 "rendering": "radio",
@@ -316,7 +316,7 @@
             },
             {
               "id": "anteriorChestExamComments",
-              "label": "Anterior chest: Comments",
+              "label": "Comments",
               "type": "obs",
               "questionOptions": {
                 "rendering": "textarea",
@@ -328,7 +328,7 @@
             },
             {
               "id": "posteriorChestExamFinding",
-              "label": "Posterior chest: Normal / Abnormal",
+              "label": "Posterior chest",
               "type": "obs",
               "questionOptions": {
                 "rendering": "radio",
@@ -347,7 +347,7 @@
             },
             {
               "id": "posteriorChestExamComments",
-              "label": "Posterior chest: Comments",
+              "label": "Comments",
               "type": "obs",
               "questionOptions": {
                 "rendering": "textarea",
@@ -359,7 +359,7 @@
             },
             {
               "id": "heartExamFinding",
-              "label": "Heart: Normal / Abnormal",
+              "label": "Heart",
               "type": "obs",
               "questionOptions": {
                 "rendering": "radio",
@@ -378,7 +378,7 @@
             },
             {
               "id": "heartExamComments",
-              "label": "Heart: Comments",
+              "label": "Comments",
               "type": "obs",
               "questionOptions": {
                 "rendering": "textarea",
@@ -390,7 +390,7 @@
             },
             {
               "id": "lungsExamFinding",
-              "label": "Lungs: Normal / Abnormal",
+              "label": "Lungs",
               "type": "obs",
               "questionOptions": {
                 "rendering": "radio",
@@ -409,7 +409,7 @@
             },
             {
               "id": "lungsExamComments",
-              "label": "Lungs: Comments",
+              "label": "Comments",
               "type": "obs",
               "questionOptions": {
                 "rendering": "textarea",
@@ -421,7 +421,7 @@
             },
             {
               "id": "abdomenExamFinding",
-              "label": "Abdomen: Normal / Abnormal",
+              "label": "Abdomen",
               "type": "obs",
               "questionOptions": {
                 "rendering": "radio",
@@ -440,7 +440,7 @@
             },
             {
               "id": "abdomenExamComments",
-              "label": "Abdomen: Comments",
+              "label": "Comments",
               "type": "obs",
               "questionOptions": {
                 "rendering": "textarea",
@@ -452,7 +452,7 @@
             },
             {
               "id": "armsExamFinding",
-              "label": "Arms: Normal / Abnormal",
+              "label": "Arms",
               "type": "obs",
               "questionOptions": {
                 "rendering": "radio",
@@ -471,7 +471,7 @@
             },
             {
               "id": "armsExamComments",
-              "label": "Arms: Comments",
+              "label": "Comments",
               "type": "obs",
               "questionOptions": {
                 "rendering": "textarea",
@@ -483,7 +483,7 @@
             },
             {
               "id": "legsExamFinding",
-              "label": "Legs: Normal / Abnormal",
+              "label": "Legs",
               "type": "obs",
               "questionOptions": {
                 "rendering": "radio",
@@ -502,7 +502,7 @@
             },
             {
               "id": "legsExamComments",
-              "label": "Legs: Comments",
+              "label": "Comments",
               "type": "obs",
               "questionOptions": {
                 "rendering": "textarea",
@@ -514,7 +514,7 @@
             },
             {
               "id": "nervousSystemExamFinding",
-              "label": "Nervous system: Normal / Abnormal",
+              "label": "Nervous system",
               "type": "obs",
               "questionOptions": {
                 "rendering": "radio",
@@ -533,7 +533,7 @@
             },
             {
               "id": "nervousSystemExamComments",
-              "label": "Nervous system: Comments",
+              "label": "Comments",
               "type": "obs",
               "questionOptions": {
                 "rendering": "textarea",
@@ -545,7 +545,7 @@
             },
             {
               "id": "genitourinaryExamFinding",
-              "label": "Genitourinary: Normal / Abnormal",
+              "label": "Genitourinary",
               "type": "obs",
               "questionOptions": {
                 "rendering": "radio",
@@ -564,7 +564,7 @@
             },
             {
               "id": "genitourinaryExamComments",
-              "label": "Genitourinary: Comments",
+              "label": "Comments",
               "type": "obs",
               "questionOptions": {
                 "rendering": "textarea",
@@ -576,7 +576,7 @@
             },
             {
               "id": "rectumExamFinding",
-              "label": "Rectum: Normal / Abnormal",
+              "label": "Rectum",
               "type": "obs",
               "questionOptions": {
                 "rendering": "radio",
@@ -595,7 +595,7 @@
             },
             {
               "id": "rectumExamComments",
-              "label": "Rectum: Comments",
+              "label": "Comments",
               "type": "obs",
               "questionOptions": {
                 "rendering": "textarea",
