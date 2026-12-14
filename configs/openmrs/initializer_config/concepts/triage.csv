@@ -1,0 +1,5 @@
+Uuid,Fully specified name:en,Fully specified name:es,Data class,Data type,Units,Allow decimals,Answers,_version:1,_order:2000
+59853e71-4a6c-4dc8-a1c5-aa69e671fad2,Blood glucose,Glucosa en sangre,Finding,Numeric,mg/dL,No,,,
+bcffa4d6-56f0-437d-be72-4eb000abe8a0,Fasting status,Abstención voluntaria de alimentos,Question,Coded,,,1065AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA;1066AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA,,
+6d2e7dc7-d1af-4757-ba32-d2198ff5e3c3,Body weight (lb),Peso corporal (libras),Finding,Numeric,lb,Yes,,,
+dfe18e32-6d76-4de9-9d73-8cf381f2ea89,Nursing note,Nota de enfermería,Question,Text,,,,,

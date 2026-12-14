@@ -1,0 +1,30 @@
+{
+  "uuid": "16157cf7-d035-4935-9aab-acb19afe586f",
+  "form": "Patient Medical History (Triage)",
+  "form_name_translation": "Historia Clínica del Paciente (Triaje)",
+  "description": "Traducción al español del formulario de triaje.",
+  "language": "es",
+  "translations": {
+    "Patient Medical History (Triage)": "Historia Clínica del Paciente (Triaje)",
+    "Vital signs": "Signos vitales",
+    "Systolic blood pressure (mmHg)": "Presión arterial sistólica (mmHg)",
+    "Diastolic blood pressure (mmHg)": "Presión arterial diastólica (mmHg)",
+    "Heart rate (bpm)": "Frecuencia cardíaca (lpm)",
+    "Respiratory rate (breaths/min)": "Frecuencia respiratoria (rpm)",
+    "Temperature (°C)": "Temperatura (°C)",
+    "Oxygen saturation SO2 (%)": "Saturación de oxígeno SO2 (%)",
+    "Blood glucose (mg/dL)": "Azúcar / glucosa (mg/dL)",
+    "Fasting": "Ayunas",
+    "Yes": "Sí",
+    "No": "No",
+    "Anthropometric measurements": "Medidas antropométricas",
+    "Weight (lb)": "Peso (libras)",
+    "Height (cm)": "Estatura (cm)",
+    "Gynecological history": "Datos ginecológicos",
+    "Date of last menstrual period": "Fecha de la última regla",
+    "Reason for visit": "Motivo de consulta",
+    "Nursing note": "Nota de enfermería",
+    "Nurse details": "Datos del enfermero(a)",
+    "Nurse name": "Nombre del enfermero(a)"
+  }
+}
