@@ -625,11 +625,11 @@
           "questions": [
             {
               "id": "diagnosis",
-              "label": "Diagnosis (ICD-10)",
+              "label": "Diagnosis",
               "type": "obs",
               "questionOptions": {
-                "rendering": "checkbox-searchable",
-                "concept": "f65ca041-c7b1-5f96-a59e-4c033f9d5fd2"
+                "rendering": "problem",
+                "concept": "1284AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA"
               }
             }
           ]
