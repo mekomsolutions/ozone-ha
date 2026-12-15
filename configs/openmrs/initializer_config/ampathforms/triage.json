@@ -1,0 +1,197 @@
+{
+  "name": "Patient Medical History (Triage)",
+  "description": "Triage intake for Hospitalito Atitlán.",
+  "version": "1",
+  "published": true,
+  "retired": false,
+  "encounter": "Vitals",
+  "encounterType": "67a71486-1a54-468f-ac3e-7091a9a79584",
+  "processor": "EncounterFormProcessor",
+  "pages": [
+    {
+      "label": "Patient Medical History (Triage)",
+      "sections": [
+        {
+          "label": "Vital signs",
+          "isExpanded": true,
+          "questions": [
+            {
+              "id": "systolicBloodPressure",
+              "label": "Systolic blood pressure (mmHg)",
+              "type": "obs",
+              "questionOptions": {
+                "rendering": "number",
+                "concept": "5085AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+                "disallowDecimals": true
+              }
+            },
+            {
+              "id": "diastolicBloodPressure",
+              "label": "Diastolic blood pressure (mmHg)",
+              "type": "obs",
+              "questionOptions": {
+                "rendering": "number",
+                "concept": "5086AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+                "disallowDecimals": true
+              }
+            },
+            {
+              "id": "heartRate",
+              "label": "Heart rate (bpm)",
+              "type": "obs",
+              "questionOptions": {
+                "rendering": "number",
+                "concept": "5087AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+                "disallowDecimals": true
+              }
+            },
+            {
+              "id": "respiratoryRate",
+              "label": "Respiratory rate (breaths/min)",
+              "type": "obs",
+              "questionOptions": {
+                "rendering": "number",
+                "concept": "5242AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+                "disallowDecimals": true
+              }
+            },
+            {
+              "id": "temperature",
+              "label": "Temperature (°C)",
+              "type": "obs",
+              "questionOptions": {
+                "rendering": "number",
+                "concept": "5088AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA"
+              }
+            },
+            {
+              "id": "oxygenSaturation",
+              "label": "Oxygen saturation SO2 (%)",
+              "type": "obs",
+              "questionOptions": {
+                "rendering": "number",
+                "concept": "5092AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+                "disallowDecimals": true
+              }
+            },
+            {
+              "id": "bloodGlucose",
+              "label": "Blood glucose (mg/dL)",
+              "type": "obs",
+              "questionOptions": {
+                "rendering": "number",
+                "concept": "59853e71-4a6c-4dc8-a1c5-aa69e671fad2",
+                "disallowDecimals": true
+              }
+            },
+            {
+              "id": "fasting",
+              "label": "Fasting",
+              "type": "obs",
+              "questionOptions": {
+                "rendering": "radio",
+                "concept": "bcffa4d6-56f0-437d-be72-4eb000abe8a0",
+                "answers": [
+                  {
+                    "concept": "1065AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+                    "label": "Yes"
+                  },
+                  {
+                    "concept": "1066AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+                    "label": "No"
+                  }
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "label": "Anthropometric measurements",
+          "isExpanded": true,
+          "questions": [
+            {
+              "id": "weightInPounds",
+              "label": "Weight (lb)",
+              "type": "obs",
+              "questionOptions": {
+                "rendering": "number",
+                "concept": "6d2e7dc7-d1af-4757-ba32-d2198ff5e3c3"
+              }
+            },
+            {
+              "id": "height",
+              "label": "Height (cm)",
+              "type": "obs",
+              "questionOptions": {
+                "rendering": "number",
+                "concept": "5090AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA"
+              }
+            }
+          ]
+        },
+        {
+          "label": "Gynecological history",
+          "isExpanded": true,
+          "questions": [
+            {
+              "id": "lastMenstrualPeriod",
+              "label": "Date of last menstrual period",
+              "type": "obs",
+              "questionOptions": {
+                "rendering": "date",
+                "concept": "1427AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA"
+              }
+            }
+          ]
+        },
+        {
+          "label": "Reason for visit",
+          "isExpanded": true,
+          "questions": [
+            {
+              "id": "reasonForVisit",
+              "label": "Reason for visit",
+              "type": "obs",
+              "questionOptions": {
+                "rendering": "textarea",
+                "concept": "160531AAAAAAAAAAAAAAAAAAAAAAAAAAAAAA"
+              }
+            }
+          ]
+        },
+        {
+          "label": "Nursing note",
+          "isExpanded": true,
+          "questions": [
+            {
+              "id": "nursingNote",
+              "label": "Nursing note",
+              "type": "obs",
+              "questionOptions": {
+                "rendering": "textarea",
+                "concept": "dfe18e32-6d76-4de9-9d73-8cf381f2ea89"
+              }
+            }
+          ]
+        },
+        {
+          "label": "Nurse details",
+          "isExpanded": true,
+          "questions": [
+            {
+              "id": "nurseName",
+              "label": "Nurse name",
+              "type": "encounterProvider",
+              "readonly": true,
+              "questionOptions": {
+                "rendering": "encounter-provider",
+                "isSearchable": true
+              }
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "referencedForms": []
+}

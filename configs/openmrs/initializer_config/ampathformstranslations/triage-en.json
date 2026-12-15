@@ -1,0 +1,30 @@
+{
+  "uuid": "874cb9f4-8e11-4b52-9f2a-bfddd5126acc",
+  "form": "Patient Medical History (Triage)",
+  "form_name_translation": "Patient Medical History (Triage)",
+  "description": "English translation of the triage form.",
+  "language": "en",
+  "translations": {
+    "Patient Medical History (Triage)": "Patient Medical History (Triage)",
+    "Vital signs": "Vital signs",
+    "Systolic blood pressure (mmHg)": "Systolic blood pressure (mmHg)",
+    "Diastolic blood pressure (mmHg)": "Diastolic blood pressure (mmHg)",
+    "Heart rate (bpm)": "Heart rate (bpm)",
+    "Respiratory rate (breaths/min)": "Respiratory rate (breaths/min)",
+    "Temperature (°C)": "Temperature (°C)",
+    "Oxygen saturation SO2 (%)": "Oxygen saturation SO2 (%)",
+    "Blood glucose (mg/dL)": "Blood glucose (mg/dL)",
+    "Fasting": "Fasting",
+    "Yes": "Yes",
+    "No": "No",
+    "Anthropometric measurements": "Anthropometric measurements",
+    "Weight (lb)": "Weight (lb)",
+    "Height (cm)": "Height (cm)",
+    "Gynecological history": "Gynecological history",
+    "Date of last menstrual period": "Date of last menstrual period",
+    "Reason for visit": "Reason for visit",
+    "Nursing note": "Nursing note",
+    "Nurse details": "Nurse details",
+    "Nurse name": "Nurse name"
+  }
+}
