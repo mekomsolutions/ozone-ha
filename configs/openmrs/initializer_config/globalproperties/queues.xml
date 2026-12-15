@@ -1,0 +1,10 @@
+<config>
+    <globalProperties>
+        <!-- Concept set holding the services offered by the HA service queues ("HA Queue Services").
+             Referenced by UUID: the queue module's name lookup depends on the current locale. -->
+        <globalProperty>
+            <property>queue.serviceConceptSetName</property>
+            <value>f16da7f9-52f7-5524-b9ab-39fbe7fe1947</value>
+        </globalProperty>
+    </globalProperties>
+</config>

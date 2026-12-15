@@ -1,0 +1,12 @@
+Uuid,Void/Retire,Name,Description,Service,Location,Status concept set,Priority concept set,_order:2000
+1e5071d7-b768-511c-90bd-b41af1fe4c90,,Triage,Triage queue (Triaje),d62d58e9-ec91-4108-9643-00f5f23bf51c,fadc6cc6-ac2c-5b26-a5fe-ed89f20fad00,,,
+8b38d43f-97cb-5531-9757-7ae263868c8d,,General Medicine,General Medicine queue (Medicina General),ef395d72-19e6-5cce-9fd1-7021e47e7090,fadc6cc6-ac2c-5b26-a5fe-ed89f20fad00,,,
+b46d6808-d869-56b9-905e-87077ed5350a,,Pediatrics,Pediatrics queue (Pediatría),3aa34f1e-8680-520f-b981-7ddf59ed1e57,fadc6cc6-ac2c-5b26-a5fe-ed89f20fad00,,,
+665277c9-4f14-5871-a832-c5385bc93d77,,Ob-Gyn,Ob-Gyn queue (Gineco-Obstetricia),349ed41c-47d8-5640-b940-fc9564e170dd,fadc6cc6-ac2c-5b26-a5fe-ed89f20fad00,,,
+5fffe564-8343-5dad-9e79-b9159ddd6ee2,,Trauma,Trauma queue (Trauma),ced8c792-6a14-5f2f-a186-aab4881c2f47,fadc6cc6-ac2c-5b26-a5fe-ed89f20fad00,,,
+09e44f6f-8c3c-5209-abab-eb791595dc10,,Dental,Dental queue (Odontología),c958b8f5-56a0-53ee-a32c-43d13b211243,fadc6cc6-ac2c-5b26-a5fe-ed89f20fad00,,,
+27e36e3a-e80e-5ad0-8c00-20a358af9417,,Ophthalmology,Ophthalmology queue (Oftalmología),981e189c-b625-5ef8-9e52-b558c57cf68f,fadc6cc6-ac2c-5b26-a5fe-ed89f20fad00,,,
+78121b8f-7fb2-51e2-8a78-6ea44b9c3234,,ER,ER queue (Emergencia),f7375a0c-f823-5683-aaa5-916ceba6999a,b0b73d44-abd3-5629-83d4-d82a74cd0366,,,
+653acb76-9e37-5561-a0ab-05b18cfe1e34,,X-Ray,X-Ray queue (Rayos X),dcde4871-722d-571d-8462-a1f2ff10215b,fadc6cc6-ac2c-5b26-a5fe-ed89f20fad00,,,
+56486224-43f1-5055-bf57-9f62801763dd,,Lab,Lab queue (Laboratorio),98df3c0a-f560-58de-9f84-7da5e641bd6c,fadc6cc6-ac2c-5b26-a5fe-ed89f20fad00,,,
+ea2f7c7a-a419-5f82-811f-e842179472b9,,Inpatient,Inpatient queue (Hospitalización),003c0262-37f4-52ba-b9bf-b5b51964b33b,7877fa59-9113-50b0-83bb-206926d1493a,,,
