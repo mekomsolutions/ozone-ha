@@ -1,0 +1,12 @@
+Uuid,Void/Retire,Fully specified name:en,Fully specified name:es,Short name:en,Short name:es,Description:en,Description:es,Data class,Data type,Answers,Members,_version:1,_order:2000
+ef395d72-19e6-5cce-9fd1-7021e47e7090,,General Medicine Service,Servicio de Medicina General,General Medicine,Medicina General,Service queue: General Medicine,Cola de servicio: Medicina General,Misc,N/A,,,,
+3aa34f1e-8680-520f-b981-7ddf59ed1e57,,Pediatrics Service,Servicio de Pediatría,Pediatrics,Pediatría,Service queue: Pediatrics,Cola de servicio: Pediatría,Misc,N/A,,,,
+349ed41c-47d8-5640-b940-fc9564e170dd,,Obstetrics and Gynecology Service,Servicio de Gineco-Obstetricia,Ob-Gyn,Gineco-Obstetricia,Service queue: Ob-Gyn,Cola de servicio: Gineco-Obstetricia,Misc,N/A,,,,
+ced8c792-6a14-5f2f-a186-aab4881c2f47,,Trauma Service,Servicio de Trauma,Trauma,Trauma,Service queue: Trauma,Cola de servicio: Trauma,Misc,N/A,,,,
+c958b8f5-56a0-53ee-a32c-43d13b211243,,Dental Service,Servicio de Odontología,Dental,Odontología,Service queue: Dental,Cola de servicio: Odontología,Misc,N/A,,,,
+981e189c-b625-5ef8-9e52-b558c57cf68f,,Ophthalmology Service,Servicio de Oftalmología,Ophthalmology,Oftalmología,Service queue: Ophthalmology,Cola de servicio: Oftalmología,Misc,N/A,,,,
+f7375a0c-f823-5683-aaa5-916ceba6999a,,Emergency Room Service,Servicio de Emergencia,ER,Emergencia,Service queue: ER,Cola de servicio: Emergencia,Misc,N/A,,,,
+dcde4871-722d-571d-8462-a1f2ff10215b,,X-Ray Service,Servicio de Rayos X,X-Ray,Rayos X,Service queue: X-Ray,Cola de servicio: Rayos X,Misc,N/A,,,,
+98df3c0a-f560-58de-9f84-7da5e641bd6c,,Laboratory Service,Servicio de Laboratorio,Lab,Laboratorio,Service queue: Lab,Cola de servicio: Laboratorio,Misc,N/A,,,,
+003c0262-37f4-52ba-b9bf-b5b51964b33b,,Inpatient Service,Servicio de Hospitalización,Inpatient,Hospitalización,Service queue: Inpatient,Cola de servicio: Hospitalización,Misc,N/A,,,,
+f16da7f9-52f7-5524-b9ab-39fbe7fe1947,,HA Queue Services,Servicios de cola HA,Queue Services,Servicios de cola,Set of services available for HA service queues,Conjunto de servicios disponibles para las colas de servicio de HA,ConvSet,N/A,,d62d58e9-ec91-4108-9643-00f5f23bf51c;ef395d72-19e6-5cce-9fd1-7021e47e7090;3aa34f1e-8680-520f-b981-7ddf59ed1e57;349ed41c-47d8-5640-b940-fc9564e170dd;ced8c792-6a14-5f2f-a186-aab4881c2f47;c958b8f5-56a0-53ee-a32c-43d13b211243;981e189c-b625-5ef8-9e52-b558c57cf68f;f7375a0c-f823-5683-aaa5-916ceba6999a;dcde4871-722d-571d-8462-a1f2ff10215b;98df3c0a-f560-58de-9f84-7da5e641bd6c;003c0262-37f4-52ba-b9bf-b5b51964b33b,,
