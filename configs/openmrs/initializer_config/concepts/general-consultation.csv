@@ -1,0 +1,44 @@
+Uuid,Fully specified name:en,Fully specified name:es,Description:en,Data class,Data type,Answers
+2f1c4219-9b84-54b0-822b-3b0e7557d662,Laboratory results,Resultados de laboratorios,,Question,Text,
+2d74e46d-1920-5ebe-ac68-92fb0bf4f102,Extended physical examination,Examen físico extenso,,Misc,N/A,
+c75e493f-da02-5da0-aa2a-bab6ef3ae45d,Simple physical examination,Examen físico simple,,Misc,N/A,
+44401777-b1d6-5543-b6f1-813e3c892bc9,Physical examination format,Formato del examen físico,,Question,Coded,2d74e46d-1920-5ebe-ac68-92fb0bf4f102;c75e493f-da02-5da0-aa2a-bab6ef3ae45d
+2c9773d0-e130-5528-945f-6c086b899e54,Physical examination - General,Examen físico - General,,Question,Coded,1115AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA;1116AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA
+310c4950-9214-5611-821e-1e3ab37f3547,Physical examination comments - General,Comentarios del examen físico - General,,Question,Text,
+c0c5f1b8-9279-54d7-9d5a-aed3a2e4599e,Physical examination - Skin,Examen físico - Piel,,Question,Coded,1115AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA;1116AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA
+0579e7d6-c153-5811-bc27-2aaabf782a48,Physical examination comments - Skin,Comentarios del examen físico - Piel,,Question,Text,
+e1fb45d0-0cc1-56c7-8d46-9935f0d8b191,Physical examination - Head,Examen físico - Cabeza,,Question,Coded,1115AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA;1116AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA
+1c1dbd0a-eba1-53fe-8928-cad0085d3b14,Physical examination comments - Head,Comentarios del examen físico - Cabeza,,Question,Text,
+9e89403e-ab67-55de-8489-fdfd02343b8d,Physical examination - Eyes,Examen físico - Ojos,,Question,Coded,1115AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA;1116AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA
+988858df-1b26-505c-a673-73944ed0bfef,Physical examination comments - Eyes,Comentarios del examen físico - Ojos,,Question,Text,
+e93fa482-5aa6-5008-9c02-5cb89978f08c,Physical examination - Ears,Examen físico - Orejas,,Question,Coded,1115AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA;1116AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA
+202f95ae-670d-5467-b8e1-413f8969e57a,Physical examination comments - Ears,Comentarios del examen físico - Orejas,,Question,Text,
+654040bb-13c1-53a4-bb64-5cb96845cf6f,Physical examination - Oropharynx,Examen físico - Orofaringe,,Question,Coded,1115AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA;1116AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA
+61bb55bc-e067-54df-ae0a-32867f1dd62b,Physical examination comments - Oropharynx,Comentarios del examen físico - Orofaringe,,Question,Text,
+be1a8ad4-26a4-53ff-b1c9-561e2c60870a,Physical examination - Neck,Examen físico - Cuello,,Question,Coded,1115AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA;1116AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA
+456a38dd-e29b-5130-ae3d-3ea599ba578f,Physical examination comments - Neck,Comentarios del examen físico - Cuello,,Question,Text,
+62204641-6cb7-5894-a845-a6533960baa2,Physical examination - Anterior chest,Examen físico - Tórax anterior,,Question,Coded,1115AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA;1116AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA
+5099ec3d-cf89-551b-bb34-9a1936704e5e,Physical examination comments - Anterior chest,Comentarios del examen físico - Tórax anterior,,Question,Text,
+0d804799-9d42-5bbd-914d-0f0a26990425,Physical examination - Posterior chest,Examen físico - Tórax posterior,,Question,Coded,1115AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA;1116AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA
+8c487593-07c1-5040-9628-a9c5586fe18b,Physical examination comments - Posterior chest,Comentarios del examen físico - Tórax posterior,,Question,Text,
+d9c800fa-fc4a-528f-9018-bcaefcb5c333,Physical examination - Heart,Examen físico - Corazón,,Question,Coded,1115AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA;1116AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA
+07ed5363-22a4-56e1-945a-8070d6350f6d,Physical examination comments - Heart,Comentarios del examen físico - Corazón,,Question,Text,
+065175f9-ccff-5739-b46f-7d2b3271ff89,Physical examination - Lungs,Examen físico - Pulmones,,Question,Coded,1115AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA;1116AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA
+1f4a9512-172a-5fcd-8194-e12ac288e6e0,Physical examination comments - Lungs,Comentarios del examen físico - Pulmones,,Question,Text,
+53fa48e4-7e70-51f9-b9a1-df8df9f4a84e,Physical examination - Abdomen,Examen físico - Abdomen,,Question,Coded,1115AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA;1116AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA
+abe3be0c-b6d1-57f6-9dfb-dddc6ebc9daa,Physical examination comments - Abdomen,Comentarios del examen físico - Abdomen,,Question,Text,
+4840b0c1-e014-5bdc-a1be-92e990ee1b3f,Physical examination - Arms,Examen físico - Brazos,,Question,Coded,1115AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA;1116AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA
+a56d6bd2-c97b-51a8-ba15-f14589927609,Physical examination comments - Arms,Comentarios del examen físico - Brazos,,Question,Text,
+7f4307e0-d8a6-59f3-b4d7-9ce52fd51194,Physical examination - Legs,Examen físico - Piernas,,Question,Coded,1115AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA;1116AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA
+52bd38ff-878e-5f7b-bcd4-da3140ef138c,Physical examination comments - Legs,Comentarios del examen físico - Piernas,,Question,Text,
+6395533c-3d91-5346-a060-edbf3da6d95f,Physical examination - Nervous system,Examen físico - Sistema nervioso,,Question,Coded,1115AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA;1116AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA
+292f860c-3de7-593c-8305-59d0c95efa36,Physical examination comments - Nervous system,Comentarios del examen físico - Sistema nervioso,,Question,Text,
+2cab276e-4c9f-5e22-bbb8-2d408f64785c,Physical examination - Genitourinary,Examen físico - Genito/Urinario,,Question,Coded,1115AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA;1116AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA
+2eab69fc-33d1-5b08-8758-b7ea2b85bafc,Physical examination comments - Genitourinary,Comentarios del examen físico - Genito/Urinario,,Question,Text,
+93d6776a-b170-5257-bf9f-38c75bbcc55d,Physical examination - Rectum,Examen físico - Recto,,Question,Coded,1115AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA;1116AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA
+a67128ec-cb06-5bb0-bf9d-98a401d1303e,Physical examination comments - Rectum,Comentarios del examen físico - Recto,,Question,Text,
+63b91cc1-cf19-5802-b8d4-26fb1f9b064c,Physical examination comments,Comentarios de los exámenes físicos,,Question,Text,
+f49ebd53-85f4-5cb2-bcb8-151347c97839,Treatment,Tratamiento,,Question,Text,
+f9718087-7d6f-529a-9e62-856f4980ef39,Management plan,Plan de manejo,,Question,Text,
+ccf85b04-8133-5684-aefd-136cfa52bad6,Transfer to emergency,Transferencia a emergencia,,Question,Coded,1065AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA;1066AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA
+f3f86b81-8b7f-5a46-9330-9a37d172fbf4,Reason for transfer to emergency,Motivo de transferencia a emergencia,,Question,Text,
